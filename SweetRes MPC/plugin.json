@@ -1,0 +1,44 @@
+{
+  "name": "SweetRes",
+  "manufacturer": "Math&",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "MtSr",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SweetRes",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Depth"
+    },
+    {
+      "parameter": 2,
+      "label": "Decay"
+    },
+    {
+      "parameter": 3,
+      "label": "Style"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Key"
+    },
+    {
+      "parameter": 5,
+      "label": "Scale"
+    },
+    {
+      "parameter": 6,
+      "label": "Degree"
+    }
+  ],
+  "file32": "VST/sweetres-arm32.so",
+  "file64": "VST/sweetres-arm64.so",
+  "description": "Accord-tuned resonator effect ported from SweetRes-Lab v6. MPC Sample Knob FX.",
+  "license": "Original implementation ported from user-supplied lab; SDK framework license applies to SDK components."
+}
