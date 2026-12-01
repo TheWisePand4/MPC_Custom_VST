@@ -1,0 +1,44 @@
+{
+  "name": "Nebula Grains",
+  "manufacturer": "MPC SDK Examples",
+  "version": "1.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "NbGr",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Nebula",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Position"
+    },
+    {
+      "parameter": 2,
+      "label": "Size"
+    },
+    {
+      "parameter": 3,
+      "label": "Pitch"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Density"
+    },
+    {
+      "parameter": 5,
+      "label": "Texture"
+    },
+    {
+      "parameter": 6,
+      "label": "Mix"
+    }
+  ],
+  "file32": "VST/nebula-grains-arm32.so",
+  "file64": "VST/nebula-grains-arm64.so",
+  "description": "Stereo granular cloud processor: tempo-synced/free center position with per-grain Texture dispersion, integer pitch, freeze, feedback and diffuse reverb.",
+  "license": "MIT"
+}
