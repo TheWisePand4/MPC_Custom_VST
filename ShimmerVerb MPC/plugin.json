@@ -1,0 +1,26 @@
+{
+  "name": "ShimmerVerb",
+  "manufacturer": "Math&",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "MtSv",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "ShimVerb",
+  "knobs": [
+    { "parameter": 0, "label": "Decay" },
+    { "parameter": 1, "label": "Tone" },
+    { "parameter": 2, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 3, "label": "Style" },
+    { "parameter": 4, "label": "Density" },
+    { "parameter": 5, "label": "Reverse" }
+  ],
+  "file32": "VST/shimmerverb-arm32.so",
+  "file64": "VST/shimmerverb-arm64.so",
+  "description": "Original stereo shimmer FDN reverb, inspired by the design concepts of DuskVerb by Joep Vanlier (MIT); no code copied.",
+  "license": "MIT"
+}
